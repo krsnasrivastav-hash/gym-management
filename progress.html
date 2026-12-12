@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Manage Customer Progress</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg,#0f172a,#1e293b);
+            margin:0;
+            padding:20px;
+            color:white;
+        }
+
+        .top-bar{
+            margin-bottom:20px;
+        }
+
+        .back-btn{
+            text-decoration:none;
+            background:#00ff88;
+            color:black;
+            padding:10px 20px;
+            border-radius:8px;
+            font-weight:bold;
+            transition:0.3s;
+        }
+
+        .back-btn:hover{
+            background:white;
+        }
+
+        h1{
+            text-align:center;
+            color:#00ff88;
+            margin-bottom:30px;
+        }
+
+        .container{
+            width:90%;
+            margin:auto;
+            background:rgba(255,255,255,0.1);
+            padding:20px;
+            border-radius:15px;
+            box-shadow:0 0 15px rgba(0,255,136,0.3);
+        }
+
+        table{
+            width:100%;
+            border-collapse:collapse;
+            text-align:center;
+        }
+
+        th{
+            background:#00ff88;
+            color:black;
+            padding:12px;
+        }
+
+        td{
+            padding:12px;
+            border-bottom:1px solid rgba(255,255,255,0.2);
+        }
+
+        tr:hover{
+            background:rgba(255,255,255,0.1);
+        }
+
+        .progress{
+            color:#00ff88;
+            font-weight:bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="top-bar">
+        <a href="home.html" class="back-btn">⬅ Back to Home</a>
+    </div>
+
+    <h1>MANAGE CUSTOMER PROGRESS</h1>
+
+    <div class="container">
+
+        <table>
+
+            <tr>
+                <th>Member ID</th>
+                <th>Member Name</th>
+                <th>Weight (kg)</th>
+                <th>Target Weight (kg)</th>
+                <th>BMI</th>
+                <th>Progress</th>
+            </tr>
+
+            <tr>
+                <td>101</td>
+                <td>Rahul Sharma</td>
+                <td>78</td>
+                <td>72</td>
+                <td>24.5</td>
+                <td class="progress">75%</td>
+            </tr>
+
+            <tr>
+                <td>102</td>
+                <td>Priya Singh</td>
+                <td>62</td>
+                <td>58</td>
+                <td>22.1</td>
+                <td class="progress">80%</td>
+            </tr>
+
+            <tr>
+                <td>103</td>
+                <td>Aman Verma</td>
+                <td>85</td>
+                <td>78</td>
+                <td>26.2</td>
+                <td class="progress">70%</td>
+            </tr>
+
+            <tr>
+                <td>104</td>
+                <td>Neha Gupta</td>
+                <td>55</td>
+                <td>52</td>
+                <td>21.0</td>
+                <td class="progress">90%</td>
+            </tr>
+
+            <tr>
+                <td>105</td>
+                <td>Rohit Kumar</td>
+                <td>88</td>
+                <td>80</td>
+                <td>27.3</td>
+                <td class="progress">65%</td>
+            </tr>
+
+        </table>
+
+    </div>
+
+</body>
+</html>

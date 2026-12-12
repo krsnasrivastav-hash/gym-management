@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gym Bill Receipt</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg,#0f172a,#1e293b);
+            margin:0;
+            padding:20px;
+            color:white;
+        }
+
+        .top-bar{
+            margin-bottom:20px;
+        }
+
+        .back-btn{
+            text-decoration:none;
+            background:#00ff88;
+            color:black;
+            padding:10px 20px;
+            border-radius:8px;
+            font-weight:bold;
+            margin-right:10px;
+        }
+
+        .print-btn{
+            background:#00ff88;
+            color:black;
+            border:none;
+            padding:10px 20px;
+            border-radius:8px;
+            font-weight:bold;
+            cursor:pointer;
+        }
+
+        .receipt{
+            max-width:700px;
+            margin:auto;
+            background:white;
+            color:black;
+            padding:30px;
+            border-radius:15px;
+            box-shadow:0 0 20px rgba(0,255,136,0.4);
+        }
+
+        h1{
+            text-align:center;
+            color:#00aa55;
+        }
+
+        .line{
+            border-top:2px dashed #555;
+            margin:15px 0;
+        }
+
+        .row{
+            display:flex;
+            justify-content:space-between;
+            margin:10px 0;
+        }
+
+        .total{
+            font-size:22px;
+            font-weight:bold;
+            color:#00aa55;
+        }
+
+        @media print{
+            .top-bar{
+                display:none;
+            }
+
+            body{
+                background:white;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="top-bar">
+        <a href="payments.html" class="back-btn">⬅ Back</a>
+        <button onclick="window.print()" class="print-btn">🖨 Print Bill</button>
+    </div>
+
+    <div class="receipt">
+
+        <h1>GYM PRO RECEIPT</h1>
+
+        <div class="line"></div>
+
+        <div class="row">
+            <span><b>Bill No:</b> B101</span>
+            <span><b>Date:</b> 06-06-2026</span>
+        </div>
+
+        <div class="line"></div>
+
+        <div class="row">
+            <span>Member Name</span>
+            <span>Rahul Sharma</span>
+        </div>
+
+        <div class="row">
+            <span>Membership Plan</span>
+            <span>Monthly</span>
+        </div>
+
+        <div class="row">
+            <span>Payment Status</span>
+            <span>PAID</span>
+        </div>
+
+        <div class="line"></div>
+
+        <div class="row">
+            <span>Membership Fee</span>
+            <span>₹1500</span>
+        </div>
+
+        <div class="row">
+            <span>GST (18%)</span>
+            <span>₹270</span>
+        </div>
+
+        <div class="line"></div>
+
+        <div class="row total">
+            <span>Total Amount</span>
+            <span>₹1770</span>
+        </div>
+
+        <div class="line"></div>
+
+        <center>
+            <h3>Thank You For Visiting GYM PRO</h3>
+            <p>Stay Fit • Stay Healthy</p>
+        </center>
+
+    </div>
+
+</body>
+</html>
+```

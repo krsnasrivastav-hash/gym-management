@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gym Equipment List</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family: Arial, sans-serif;
+
+            background:
+            linear-gradient(
+                rgba(0,0,0,0.8),
+                rgba(0,0,0,0.8)
+            ),
+            url('gym-bg.png');
+
+            background-size:cover;
+            background-position:center;
+            background-repeat:no-repeat;
+            background-attachment:fixed;
+
+            padding:20px;
+            color:white;
+        }
+
+        .top-bar{
+            margin-bottom:20px;
+        }
+
+        .back-btn{
+            text-decoration:none;
+            background:#00ff88;
+            color:black;
+            padding:12px 20px;
+            border-radius:8px;
+            font-weight:bold;
+            transition:0.3s;
+        }
+
+        .back-btn:hover{
+            background:white;
+            transform:scale(1.05);
+        }
+
+        h1{
+            text-align:center;
+            color:#00ff88;
+            margin-bottom:25px;
+            text-shadow:0 0 15px #00ff88;
+            animation:glow 2s infinite alternate;
+        }
+
+        @keyframes glow{
+            from{
+                text-shadow:0 0 10px #00ff88;
+            }
+            to{
+                text-shadow:0 0 25px #00ff88;
+            }
+        }
+
+        .container{
+            width:90%;
+            margin:auto;
+            background:rgba(255,255,255,0.12);
+            backdrop-filter:blur(12px);
+            padding:20px;
+            border-radius:20px;
+            box-shadow:0 0 25px rgba(0,255,136,0.4);
+        }
+
+        table{
+            width:100%;
+            border-collapse:collapse;
+            text-align:center;
+        }
+
+        th{
+            background:#00ff88;
+            color:black;
+            padding:14px;
+        }
+
+        td{
+            padding:14px;
+            border-bottom:1px solid rgba(255,255,255,0.2);
+        }
+
+        tr{
+            transition:0.3s;
+        }
+
+        tr:hover{
+            background:rgba(0,255,136,0.15);
+            transform:scale(1.01);
+        }
+
+        .available{
+            background:#00ff88;
+            color:black;
+            padding:6px 12px;
+            border-radius:20px;
+            font-weight:bold;
+        }
+
+        @media(max-width:768px){
+            .container{
+                overflow-x:auto;
+            }
+
+            h1{
+                font-size:24px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="top-bar">
+        <a href="home.html" class="back-btn">⬅ Back to Home</a>
+    </div>
+
+    <h1>GYM EQUIPMENT LIST</h1>
+
+    <div class="container">
+
+        <table>
+
+            <tr>
+                <th>Equipment ID</th>
+                <th>Equipment Name</th>
+                <th>Quantity</th>
+                <th>Category</th>
+                <th>Condition</th>
+                <th>Status</th>
+            </tr>
+
+            <tr>
+                <td>E101</td>
+                <td>Treadmill</td>
+                <td>5</td>
+                <td>Cardio</td>
+                <td>Excellent</td>
+                <td><span class="available">Available</span></td>
+            </tr>
+
+            <tr>
+                <td>E102</td>
+                <td>Exercise Bike</td>
+                <td>4</td>
+                <td>Cardio</td>
+                <td>Good</td>
+                <td><span class="available">Available</span></td>
+            </tr>
+
+            <tr>
+                <td>E103</td>
+                <td>Bench Press</td>
+                <td>3</td>
+                <td>Strength</td>
+                <td>Excellent</td>
+                <td><span class="available">Available</span></td>
+            </tr>
+
+            <tr>
+                <td>E104</td>
+                <td>Dumbbell Set</td>
+                <td>20</td>
+                <td>Strength</td>
+                <td>Good</td>
+                <td><span class="available">Available</span></td>
+            </tr>
+
+            <tr>
+                <td>E105</td>
+                <td>Leg Press Machine</td>
+                <td>2</td>
+                <td>Strength</td>
+                <td>Excellent</td>
+                <td><span class="available">Available</span></td>
+            </tr>
+
+            <tr>
+                <td>E106</td>
+                <td>Lat Pulldown Machine</td>
+                <td>2</td>
+                <td>Strength</td>
+                <td>Good</td>
+                <td><span class="available">Available</span></td>
+            </tr>
+
+            <tr>
+                <td>E107</td>
+                <td>Cable Machine</td>
+                <td>3</td>
+                <td>Strength</td>
+                <td>Excellent</td>
+                <td><span class="available">Available</span></td>
+            </tr>
+
+            <tr>
+                <td>E108</td>
+                <td>Rowing Machine</td>
+                <td>2</td>
+                <td>Cardio</td>
+                <td>Good</td>
+                <td><span class="available">Available</span></td>
+            </tr>
+
+        </table>
+
+    </div>
+
+</body>
+</html>
+

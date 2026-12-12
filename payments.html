@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gym Payments</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg,#0f172a,#1e293b);
+            margin:0;
+            padding:20px;
+            color:white;
+        }
+
+        .top-bar{
+            margin-bottom:20px;
+        }
+
+        .back-btn{
+            text-decoration:none;
+            background:#00ff88;
+            color:black;
+            padding:10px 20px;
+            border-radius:8px;
+            font-weight:bold;
+            transition:0.3s;
+        }
+
+        .back-btn:hover{
+            background:white;
+        }
+
+        h1{
+            text-align:center;
+            color:#00ff88;
+            margin-bottom:30px;
+        }
+
+        .container{
+            width:90%;
+            margin:auto;
+            background:rgba(255,255,255,0.1);
+            padding:20px;
+            border-radius:15px;
+            box-shadow:0 0 15px rgba(0,255,136,0.3);
+        }
+
+        table{
+            width:100%;
+            border-collapse:collapse;
+            text-align:center;
+        }
+
+        th{
+            background:#00ff88;
+            color:black;
+            padding:12px;
+        }
+
+        td{
+            padding:12px;
+            border-bottom:1px solid rgba(255,255,255,0.2);
+        }
+
+        tr:hover{
+            background:rgba(255,255,255,0.1);
+        }
+
+        .paid{
+            color:#00ff88;
+            font-weight:bold;
+        }
+
+        .pending{
+            color:#ffcc00;
+            font-weight:bold;
+        }
+
+        .bill-btn{
+            background:#00ff88;
+            color:black;
+            border:none;
+            padding:8px 15px;
+            border-radius:5px;
+            font-weight:bold;
+            cursor:pointer;
+        }
+
+        .bill-btn:hover{
+            background:white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="top-bar">
+        <a href="home.html" class="back-btn">⬅ Back to Home</a>
+    </div>
+
+    <h1>GYM PAYMENT DETAILS</h1>
+
+    <div class="container">
+
+        <table>
+
+            <tr>
+                <th>Payment ID</th>
+                <th>Member Name</th>
+                <th>Membership Plan</th>
+                <th>Amount (₹)</th>
+                <th>Payment Date</th>
+                <th>Status</th>
+                <th>Bill</th>
+            </tr>
+
+            <tr>
+                <td>P101</td>
+                <td>Rahul Sharma</td>
+                <td>Monthly</td>
+                <td>1500</td>
+                <td>01-06-2026</td>
+                <td class="paid">Paid</td>
+                <td><a href="bill.html"><button class="bill-btn">Generate Bill</button></a></td>
+            </tr>
+
+            <tr>
+                <td>P102</td>
+                <td>Priya Singh</td>
+                <td>Quarterly</td>
+                <td>4000</td>
+                <td>28-05-2026</td>
+                <td class="paid">Paid</td>
+                <td><a href="bill.html"><button class="bill-btn">Generate Bill</button></a></td>
+            </tr>
+
+            <tr>
+                <td>P103</td>
+                <td>Aman Verma</td>
+                <td>Yearly</td>
+                <td>12000</td>
+                <td>25-05-2026</td>
+                <td class="paid">Paid</td>
+                <td><a href="bill.html"><button class="bill-btn">Generate Bill</button></a></td>
+            </tr>
+
+            <tr>
+                <td>P104</td>
+                <td>Neha Gupta</td>
+                <td>Monthly</td>
+                <td>1500</td>
+                <td>02-06-2026</td>
+                <td class="pending">Pending</td>
+                <td><a href="bill.html"><button class="bill-btn">Generate Bill</button></a></td>
+            </tr>
+
+            <tr>
+                <td>P105</td>
+                <td>Rohit Kumar</td>
+                <td>Yearly</td>
+                <td>12000</td>
+                <td>30-05-2026</td>
+                <td class="paid">Paid</td>
+                <td><a href="bill.html"><button class="bill-btn">Generate Bill</button></a></td>
+            </tr>
+
+        </table>
+
+    </div>
+
+</body>
+</html>
+```

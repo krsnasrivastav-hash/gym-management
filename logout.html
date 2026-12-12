@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gym Management System Login</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Segoe UI',sans-serif;
+        }
+
+        body{
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+
+            background:
+            linear-gradient(
+                rgba(0,0,0,0.75),
+                rgba(0,0,0,0.75)
+            ),
+            url('login-bg.png');
+
+            background-size:cover;
+            background-position:center;
+            background-repeat:no-repeat;
+        }
+
+        .login-box{
+            width:400px;
+            padding:35px;
+
+            background:rgba(255,255,255,0.1);
+            backdrop-filter:blur(15px);
+
+            border-radius:20px;
+            box-shadow:0 0 25px rgba(0,255,136,0.5);
+
+            text-align:center;
+            color:white;
+        }
+
+        h1{
+            color:#00ff88;
+            margin-bottom:10px;
+            text-shadow:0 0 15px #00ff88;
+        }
+
+        .subtitle{
+            color:#ddd;
+            margin-bottom:25px;
+        }
+
+        input{
+            width:100%;
+            padding:14px;
+            margin:10px 0;
+            border:none;
+            border-radius:10px;
+            font-size:16px;
+            background:rgba(255,255,255,0.9);
+        }
+
+        input:focus{
+            outline:none;
+            box-shadow:0 0 10px #00ff88;
+        }
+
+        button{
+            width:100%;
+            padding:14px;
+            margin-top:15px;
+            border:none;
+            border-radius:10px;
+            background:#00ff88;
+            color:black;
+            font-size:18px;
+            font-weight:bold;
+            cursor:pointer;
+            transition:0.3s;
+        }
+
+        button:hover{
+            background:white;
+            transform:scale(1.03);
+        }
+
+        p{
+            margin-top:20px;
+            color:white;
+        }
+
+        a{
+            color:#00ff88;
+            text-decoration:none;
+            font-weight:bold;
+        }
+
+        a:hover{
+            text-decoration:underline;
+        }
+
+        .gym-icon{
+            font-size:50px;
+            margin-bottom:10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="login-box">
+
+        <div class="gym-icon"></div>
+
+        <h1>GYM PRO LOGIN</h1>
+
+        <p class="subtitle">Welcome Back Athlete</p>
+
+        <form>
+            <input type="text" placeholder="👤 Enter Username" required>
+
+            <input type="password" placeholder="🔒 Enter Password" required>
+
+            <button type="button" onclick="window.location.href='home.html'">
+                LOGIN
+            </button>
+        </form>
+
+        <p>
+            Don't have an account?
+            <a href="#">Register</a>
+        </p>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gym Management System</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Segoe UI',sans-serif;
+        }
+
+        body{
+            background:
+            linear-gradient(
+                rgba(0,0,0,0.7),
+                rgba(0,0,0,0.7)
+            ),
+            url('gym-bg.png');
+
+            background-size:cover;
+            background-position:center;
+            background-repeat:no-repeat;
+            background-attachment:fixed;
+
+            min-height:100vh;
+            color:white;
+        }
+
+        .navbar{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:20px 50px;
+            background:rgba(0,0,0,0.4);
+            backdrop-filter:blur(10px);
+        }
+
+        .logo{
+            font-size:30px;
+            font-weight:bold;
+            color:#00ff88;
+        }
+
+        .menu a{
+            text-decoration:none;
+            color:white;
+            margin-left:25px;
+            font-size:18px;
+        }
+
+        .menu a:hover{
+            color:#00ff88;
+        }
+
+        .hero{
+            height:80vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+            flex-direction:column;
+        }
+
+        .hero h1{
+            font-size:60px;
+            margin-bottom:20px;
+            text-shadow:0 0 20px #00ff88;
+        }
+
+        .hero p{
+            font-size:22px;
+            margin-bottom:30px;
+            color:#d1d5db;
+        }
+
+        .btn{
+            padding:15px 35px;
+            background:#00ff88;
+            color:black;
+            text-decoration:none;
+            border-radius:30px;
+            font-size:20px;
+            font-weight:bold;
+            transition:0.3s;
+        }
+
+        .btn:hover{
+            background:white;
+            transform:scale(1.05);
+        }
+
+        .cards{
+            display:flex;
+            justify-content:center;
+            gap:30px;
+            margin-bottom:50px;
+            flex-wrap:wrap;
+        }
+
+        .card{
+            width:250px;
+            padding:25px;
+            text-align:center;
+            background:rgba(255,255,255,0.15);
+            backdrop-filter:blur(10px);
+            border-radius:15px;
+            box-shadow:0 0 20px rgba(0,255,136,0.4);
+        }
+
+        .card h3{
+            color:#00ff88;
+            margin-bottom:10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="navbar">
+        <div class="logo">GYM PRO</div>
+
+        <div class="menu">
+            <a href="home.html">Home</a>
+            <a href="member.html">Members</a>
+            <a href="Equipment.html">Equipment</a>
+            <a href="progress.html">Progress</a>
+            <a href="payments.html">Payments</a>
+            <a href="logout.html">Logout</a>
+        </div>
+    </div>
+
+    <div class="hero">
+        <h1>WELCOME TO GYM MANAGEMENT SYSTEM</h1>
+
+        <p>Track Members, Trainers & Fitness Progress Efficiently</p>
+
+        <a href="member.html" class="btn">Get Started</a>
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>500+</h3>
+            <p>Active Members</p>
+        </div>
+
+        <div class="card">
+            <h3>25+</h3>
+            <p>Professional Trainers</p>
+        </div>
+
+        <div class="card">
+            <h3>15+</h3>
+            <p>Fitness Programs</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
+```
